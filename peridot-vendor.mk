@@ -902,6 +902,7 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgps.utils \
     libgpt \
+    libgsc \
     libgsl \
     libhdcp1prov \
     libhdcp2p2prov \
