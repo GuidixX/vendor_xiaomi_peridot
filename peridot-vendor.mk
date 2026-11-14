@@ -487,56 +487,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/peridot/proprietary/odm/lib64/bm3b73v04s12n60.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm3b73v04s12n60.bin \
     vendor/xiaomi/peridot/proprietary/odm/lib64/bm3b73v04s12n61.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm3b73v04s12n61.bin \
     vendor/xiaomi/peridot/proprietary/odm/lib64/bm3b73v04s12n62.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm3b73v04s12n62.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a68v08s12n52.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a68v08s12n52.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a68v08s12n53.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a68v08s12n53.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n02.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n02.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n03.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n03.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n04.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n04.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n06.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n06.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n07.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n07.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n12.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n12.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n13.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n13.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n14.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n14.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n15.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n15.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n16.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n16.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n17.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n17.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n18.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n18.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n19.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n19.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n20.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n20.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n21.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n21.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n22.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n22.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n23.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n23.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n24.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n24.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n25.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n25.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n26.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n26.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n27.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n27.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n28.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n28.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n29.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n29.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n30.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n30.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n35.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n35.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n36.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n36.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n37.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n37.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n38.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n38.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n39.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n39.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n40.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n40.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n43.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n43.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n44.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n44.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n45.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n45.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n46.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n46.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n47.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n47.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n48.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n48.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n49.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n49.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n50.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n50.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n51.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n51.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n54.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n54.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n55.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n55.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n56.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n56.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n57.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n57.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n58.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n58.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n59.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n59.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n60.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n60.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n61.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n61.bin \
-    vendor/xiaomi/peridot/proprietary/odm/lib64/bm4a73v08s12n62.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm4a73v08s12n62.bin \
     vendor/xiaomi/peridot/proprietary/odm/lib64/camera/aon_front_1.pb:$(TARGET_COPY_OUT_ODM)/lib64/camera/aon_front_1.pb \
     vendor/xiaomi/peridot/proprietary/odm/lib64/camera/bitmlconfig.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/bitmlconfig.bin \
     vendor/xiaomi/peridot/proprietary/odm/lib64/camera/bitmlconfig_sm8635.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/bitmlconfig_sm8635.bin \
@@ -571,15 +521,19 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/peridot/proprietary/system/etc/sysconfig/qti_whitelist.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/qti_whitelist.xml \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/init/qspa_system.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/qspa_system.rc \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/init/vendor.qti.hardware.qccsyshal@1.2-service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/vendor.qti.hardware.qccsyshal@1.2-service.rc \
+    vendor/xiaomi/peridot/proprietary/system_ext/etc/init/wfdservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/wfdservice.rc \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.hotwordenrollment.common.util.xml \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/permissions/com.qti.qcc.vendor_qcc.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.qti.qcc.vendor_qcc.xml \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/permissions/qcrilhook.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qcrilhook.xml \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/permissions/qti_permissions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qti_permissions.xml \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/permissions/vendor.qti.ims.rcsservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/vendor.qti.ims.rcsservice.xml \
+    vendor/xiaomi/peridot/proprietary/system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/qspa/qspa_default.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/qspa/qspa_default.rc \
+    vendor/xiaomi/peridot/proprietary/system_ext/etc/seccomp_policy/wfdservice64.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/wfdservice64.policy \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_telephony_system_packages_config.xml \
     vendor/xiaomi/peridot/proprietary/system_ext/etc/sysconfig/qti_whitelist_system_ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_whitelist_system_ext.xml \
+    vendor/xiaomi/peridot/proprietary/system_ext/etc/wfdconfigsink.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wfdconfigsink.xml \
     vendor/xiaomi/peridot/proprietary/vendor/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__3.0.0_0.0__eai_2.10_enpu3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__3.0.0_0.0__eai_2.10_enpu3.pmd \
     vendor/xiaomi/peridot/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__11.0.1.6_1.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.0__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__11.0.1.6_1.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.0__eai_3.4_enpuv4.pmd \
     vendor/xiaomi/peridot/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd \
@@ -653,10 +607,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/peridot/proprietary/vendor/etc/gps.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps.conf \
     vendor/xiaomi/peridot/proprietary/vendor/etc/gps_diag.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gps_diag.cfg \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-qti.rc \
+    vendor/xiaomi/peridot/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/android.hardware.gatekeeper-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service-qti.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/android.hardware.secure_element-service.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element-service.qti.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/android.hardware.security.keymint-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service-qti.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/cnd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cnd.rc \
+    vendor/xiaomi/peridot/proprietary/vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/dataadpl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataadpl.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/dataqti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataqti.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/dpmQmiMgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dpmQmiMgr.rc \
@@ -706,6 +662,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/vendor.sensors.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.qti.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/vendor.sensors.sscrpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.sscrpcd.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
+    vendor/xiaomi/peridot/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
     vendor/xiaomi/peridot/proprietary/vendor/etc/kvh2xml.xml:$(TARGET_COPY_OUT_VENDOR)/etc/kvh2xml.xml \
     vendor/xiaomi/peridot/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/xiaomi/peridot/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
@@ -736,12 +693,16 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/peridot/proprietary/vendor/etc/seccomp_policy/qti-systemd.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qti-systemd.policy \
     vendor/xiaomi/peridot/proprietary/vendor/etc/seccomp_policy/qwesd@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qwesd@2.0.policy \
     vendor/xiaomi/peridot/proprietary/vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/vendor.qti.hardware.dsp.policy \
+    vendor/xiaomi/peridot/proprietary/vendor/etc/seccomp_policy/wfdhdcphalservice.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/wfdhdcphalservice.policy \
+    vendor/xiaomi/peridot/proprietary/vendor/etc/seccomp_policy/wfdvndservice.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/wfdvndservice.policy \
+    vendor/xiaomi/peridot/proprietary/vendor/etc/seccomp_policy/wifidisplayhalservice.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/wifidisplayhalservice.policy \
     vendor/xiaomi/peridot/proprietary/vendor/etc/sensor_diag.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/sensor_diag.cfg \
     vendor/xiaomi/peridot/proprietary/vendor/etc/sensors/config/chre_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/chre_dynamic_sensors.json \
     vendor/xiaomi/peridot/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config \
     vendor/xiaomi/peridot/proprietary/vendor/etc/ssg/ta_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/ta_config.json \
     vendor/xiaomi/peridot/proprietary/vendor/etc/ssg/tz_whitelist.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/tz_whitelist.json \
     vendor/xiaomi/peridot/proprietary/vendor/etc/telephony_packages.xml:$(TARGET_COPY_OUT_VENDOR)/etc/telephony_packages.xml \
+    vendor/xiaomi/peridot/proprietary/vendor/etc/wfdconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wfdconfig.xml \
     vendor/xiaomi/peridot/proprietary/vendor/etc/xiaomi_ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/xiaomi_ecc_list.xml \
     vendor/xiaomi/peridot/proprietary/vendor/etc/xiaomi_ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/xiaomi_ecc_list_preference.xml \
     vendor/xiaomi/peridot/proprietary/vendor/etc/xtwifi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/xtwifi.conf \
@@ -791,6 +752,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.capabilityconfigstore@1.0-impl \
     vendor.qti.hardware.qseecom@1.0-impl \
     vendor.qti.hardware.soter-impl \
+    vendor.qti.hardware.wifidisplaysession@1.0-impl \
     vulkan.adreno \
     lib-imscommon \
     lib-imsdcservice \
@@ -810,6 +772,7 @@ PRODUCT_PACKAGES += \
     libEvrcSwCodec \
     libFace3DTA \
     libFace3D_hlos \
+    libFileMux_proprietary \
     libFlacSwDec \
     libGPMTEEC_vendor \
     libGPQeSE \
@@ -962,6 +925,7 @@ PRODUCT_PACKAGES += \
     libmialgo \
     libminkdescriptor \
     libminksocket_vendor \
+    libmiracast \
     libmis6 \
     libmisfpsop \
     libmisight \
@@ -970,6 +934,9 @@ PRODUCT_PACKAGES += \
     libmispowerop \
     libmisr \
     libmm-hdcpmgr \
+    libmmosal_vendor \
+    libmmrtpdecoder_vendor \
+    libmmrtpencoder_vendor \
     libnicm \
     libnicm_dsi \
     libnicm_interface \
@@ -1147,6 +1114,26 @@ PRODUCT_PACKAGES += \
     libvpphvx \
     libvppimmotion \
     libvpplibrary \
+    libwfdcodecv4l2_proprietary \
+    libwfdcommonutils_proprietary \
+    libwfdconfigutils_proprietary \
+    libwfddisplayconfig_vendor \
+    libwfdhdcpcp \
+    libwfdhdcpservice_proprietary \
+    libwfdmminterface_proprietary \
+    libwfdmmservice_proprietary \
+    libwfdmmsrc_proprietary \
+    libwfdmodulehdcpsession \
+    libwfdrtsp_vendor \
+    libwfdsessionmodule \
+    libwfdsourcesession_proprietary \
+    libwfdsourcesm_proprietary \
+    libwfduibcinterface_vendor \
+    libwfduibcsink_vendor \
+    libwfduibcsinkinterface_vendor \
+    libwfduibcsrc_vendor \
+    libwfduibcsrcinterface_vendor \
+    libwfdutils_proprietary \
     libwifiobserver \
     libwms \
     libwqe \
@@ -1199,7 +1186,6 @@ PRODUCT_PACKAGES += \
     libvpp_frc \
     libvpp_svc_skel \
     libvpp_vqa_networks \
-    libvpt_action_recognition \
     libworker_pool \
     sensors.qsh \
     libasphere \
@@ -1304,12 +1290,15 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim_remote_server-V1-ndk \
     vendor.qti.hardware.radio.uim_remote_server@1.0 \
     vendor.qti.hardware.sensorscalibrate-V1-ndk \
+    vendor.qti.hardware.sigma_miracast@1.0 \
     vendor.qti.hardware.slmadapter@1.0 \
     vendor.qti.hardware.soter-V1-ndk \
     vendor.qti.hardware.vpp-V1-ndk \
     vendor.qti.hardware.vpp@1.1 \
     vendor.qti.hardware.vpp@1.2 \
     vendor.qti.hardware.vpp@1.3 \
+    vendor.qti.hardware.wifidisplaysession@1.0_vendor \
+    vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
     vendor.qti.hardware.wigig.netperftuner@1.0 \
     vendor.qti.ims.callcapability@1.0 \
     vendor.qti.ims.callcapabilityaidlservice-V1-ndk \
@@ -1350,7 +1339,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libDspIOProxy_skel_so \
     vendor_lib_rfsa_adsp_libSnpeHtpV73Skel_so \
     vendor_lib_rfsa_adsp_libhalide_hexagon_remote_skel_so \
-    vendor_lib_rfsa_adsp_libtracker_6dof_skel_8450_so \
     vendor_lib_rfsa_adsp_nearby_napp_header \
     vendor_lib_rfsa_adsp_nearby_so \
     lib-imsvideocodec \
@@ -1360,10 +1348,31 @@ PRODUCT_PACKAGES += \
     libdiag_system \
     libimscamera_jni \
     libimsmedia_jni \
+    libmmosal \
+    libmmparser_lite \
+    libmmrtpdecoder \
+    libmmrtpencoder \
     libqcc \
     libqcc_file_agent_sys \
     libqccdme \
     libqccfileservice \
+    libwfdavenhancements \
+    libwfdclient \
+    libwfdcommonutils \
+    libwfdconfigutils \
+    libwfddisplayconfig \
+    libwfdmminterface \
+    libwfdmmsink \
+    libwfdmmsrc_system \
+    libwfdnative \
+    libwfdrtsp \
+    libwfdservice \
+    libwfdsinksm \
+    libwfduibcinterface \
+    libwfduibcsink \
+    libwfduibcsinkinterface \
+    libwfduibcsrc \
+    libwfduibcsrcinterface \
     vendor.qti.ImsRtpService-V1-ndk \
     vendor.qti.ImsRtpService-V2-ndk \
     vendor.qti.diaghal@1.0 \
@@ -1372,6 +1381,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qccsyshal@1.2-halimpl \
     vendor.qti.hardware.qccsyshal@1.2 \
     vendor.qti.hardware.qccvndhal@1.0 \
+    vendor.qti.hardware.wifidisplaysession@1.0 \
+    vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk \
     vendor.qti.imsrtpservice@3.0 \
     vendor.qti.imsrtpservice@3.1 \
     vendor.qti.qccsyshal_aidl-V1-ndk \
@@ -1576,7 +1587,6 @@ PRODUCT_PACKAGES += \
     libMiMotion \
     libMiPhotoFilter \
     libMiStereoFactoryCalibAnalyzeBin_qual \
-    libPlatformValidatorShared \
     libQnnChrometraceProfilingReader \
     libQnnCpu \
     libQnnDsp \
@@ -1777,13 +1787,9 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_capi_elus_tx_so \
     odm_lib_rfsa_adsp_libCalculator_skel_so \
     odm_lib_rfsa_adsp_libQnnHtpV73_so \
-    odm_lib_rfsa_adsp_libQnnHtpV73QemuDriver_so \
     odm_lib_rfsa_adsp_libQnnHtpV73Skel_so \
-    odm_lib_rfsa_adsp_libQnnHtpV75_so \
-    odm_lib_rfsa_adsp_libQnnHtpV75Skel_so \
     odm_lib_rfsa_adsp_libQnnSaver_so \
     odm_lib_rfsa_adsp_libQnnSystem_so \
-    odm_lib_rfsa_adsp_libSnpeHtpV75Skel_so \
     odm_lib_rfsa_adsp_libadsp_jpege_skel_so \
     odm_lib_rfsa_adsp_libarc_htp_driver_skel_so \
     odm_lib_rfsa_adsp_libarcsoft_beauty_hvx_skel_so \
@@ -1812,8 +1818,10 @@ PRODUCT_PACKAGES += \
     QCC \
     QtiTelephonyService \
     QtiTelephony \
+    WfdService \
     ims \
     qcrilmsgtunnel \
+    WfdCommon \
     androidx.camera.extensions.impl \
     uimgbalibrary \
     uimgbamanagerlibrary \
@@ -1837,6 +1845,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.rcsuce-V1.2-java \
     vendor.qti.ims.rcsuceaidlservice-V1-java \
     ImsRtpService-aidl.xml \
+    android.hardware.drm_wfdhdcp-service.xml \
     android.hardware.radio.config.xml \
     android.hardware.radio.data.xml \
     android.hardware.radio.messaging.xml \
@@ -1877,6 +1886,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.sensorscalibrate.xml \
     vendor.qti.hardware.soter-service.xml \
     vendor.qti.hardware.vpp-service.xml \
+    vendor.qti.hardware.wifidisplaysession-service.xml \
     vendor.qti.ims.factoryaidlservice.xml \
     vendor.qti.qccvndhal_aidl-service.xml \
     vendor.qti.qspmhal-service.xml \
@@ -1966,16 +1976,19 @@ PRODUCT_PACKAGES += \
     vendor.qti.qspmhal-service \
     vendor_modprobe \
     vppservice \
+    wfdhdcphalservice \
+    wfdvndservice \
+    wifidisplayhalservice \
     xtra-daemon \
     xtwifi-client \
     qccsyshal@1.2-service \
+    wfdservice64 \
     android.hardware.gnss-aidl-service-qti \
     vendor.qti.camera.provider-service_64 \
     mlipayd
 
 PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libCalculator_skel_so \
-    vendor_lib_rfsa_adsp_libSnpeHtpV75Skel_so \
     vendor_lib64_camera_aon_front_1_pb \
     vendor_lib64_camera_bitmlconfig_bin \
     vendor_lib64_camera_bitmlconfig_sm8635_bin \
@@ -1985,6 +1998,10 @@ PRODUCT_PACKAGES += \
     vendor_lib64_rfs_dsp_libqsegnetengine_dsp_skel_so \
     system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
+    system_ext_priv-app_WfdService_lib_arm64_libwfdnative_so \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so \
     vendor_lib64_libq3dtools_adreno_so
+
+PRODUCT_BOOT_JARS += \
+    WfdCommon
